@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astro-orchestra"
+version = "0.1.0"
+description = "Graph-first modular astrophysics manuscript engine and 757-paper empirical classifier (Lite)."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Johnny Esteves" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "pydantic>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/estevesjh/astro-orchestra"
+Repository = "https://github.com/estevesjh/astro-orchestra"
+
+[project.optional-dependencies]
+pdf = ["pypdfium2>=4.0"]
+dev = ["pytest>=7.0", "pypdfium2>=4.0"]
+
+[project.scripts]
+astro-orchestra = "astro_orchestra.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

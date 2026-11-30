@@ -1,0 +1,14 @@
+schema_version: 1
+inherit_sources:
+  global_registry: ""
+  concept_avoid_phrases: false
+  sim_superseded_patterns: false
+entries:
+  - term: "legacy proxy"
+    kind: prose_phrase
+    scope: paper_local
+    severity: MAJOR
+    case_sensitive: false
+    replacement: "calibrated richness observable"
+    reason: "Avoid vague proxy phrasing; name the calibrated observable directly."
+    sync_to_global: false

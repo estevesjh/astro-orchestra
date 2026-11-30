@@ -1,0 +1,12 @@
+ui-src/node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.astro-orchestra/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.DS_Store

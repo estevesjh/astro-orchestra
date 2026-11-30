@@ -1,0 +1,43 @@
+schema_version: 1
+reserved_global_rules: []
+symbols:
+  - id: SYM-RAD
+    concept_id: radial.projected_radius
+    concept: "Projected Cluster Radius"
+    latex: "R"
+    macro: "\\rad"
+    units: "Mpc"
+    h_scaling: "h^-1"
+    owner_section: theory
+    code_vars: ["r_mpc"]
+    figure_label: "R [Mpc]"
+    physical_meaning: "Projected transverse separation from the cluster center."
+    role: primitive
+    depends_on: []
+  - id: SYM-SIGMA
+    concept_id: lensing.surface_mass_density
+    concept: "Projected Surface Mass Density"
+    latex: "\\Sigma(R)"
+    macro: "\\sigmar"
+    units: "M_sun / pc^2"
+    h_scaling: "h^1"
+    owner_section: theory
+    code_vars: ["sigma_r"]
+    figure_label: "\\Sigma(R)"
+    physical_meaning: "Projected mass surface density at transverse radius R."
+    role: parameter
+    depends_on: [SYM-RAD]
+  - id: SYM-DSIG
+    concept_id: lensing.excess_surface_density
+    concept: "Excess Surface Mass Density"
+    latex: "\\Delta\\Sigma(R)"
+    macro: "\\dsig"
+    units: "M_sun / pc^2"
+    h_scaling: "h^1"
+    owner_section: theory
+    code_vars: ["delta_sigma"]
+    figure_label: "\\Delta\\Sigma(R)"
+    physical_meaning: "Mean interior surface mass density minus local surface density at radius R."
+    role: derived
+    depends_on: [SYM-RAD, SYM-SIGMA]
+    defined_by_eq: "eq:dsig"

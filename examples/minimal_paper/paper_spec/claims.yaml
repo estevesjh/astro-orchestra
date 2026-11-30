@@ -1,0 +1,21 @@
+schema_version: 1
+assumptions:
+  - id: ASM-THIN-LENS
+    statement: "Cluster weak-lensing shear obeys the thin-lens projection approximation."
+    declared_in: theory
+    tested_in: results
+    falsification_test: "Compare projected thin-lens profile against full ray-tracing mock."
+claims:
+  - id: CL-LENS-SIGNAL
+    owner_section: results
+    reference_only_sections: [theory]
+    concept_ids: [lensing.excess_surface_density]
+    statement: "Stacked excess surface density recovers the true halo mass within 3%."
+    physical_meaning: "Radial tangential shear profile unbiased outside the cluster core."
+    evidence_refs:
+      figures: [FIG-DELTA-SIGMA]
+      equations: ["eq:dsig"]
+      values_macros: []
+    assumptions_required: [ASM-THIN-LENS]
+    validity_regime: "R >= 0.2 Mpc"
+    explicit_non_claims: "Does not constrain baryonic feedback inside 0.1 Mpc."

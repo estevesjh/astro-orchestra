@@ -1,0 +1,28 @@
+schema_version: 1
+manuscript:
+  title: "Stacked Weak-Lensing Mass Profiles in Mock Galaxy Clusters"
+  short_title: "Cluster Lensing Profiles"
+  journal: "ApJ"
+  template: "aastex7"
+conventions:
+  units:
+    radius: "Mpc"
+    surface_mass_density: "M_sun / pc^2"
+  crossover_scale: "1.0 Mpc"
+  cosmology_note: "Flat LCDM with Omega_m = 0.3, h = 0.7"
+argument_arc:
+  stasis: "Stacked cluster weak lensing constrains mean halo mass profiles."
+  instability: "Unmodeled miscentering biases inner excess surface density measurements."
+  physical_cost: "Mass estimates shift by ~15% if miscentering is ignored."
+  resolution: "Model excess surface density radially using conserved thin-lens assumptions."
+sections:
+  - id: theory
+    fn: build_theory
+    wave: 1
+    word_budget: [400, 1200]
+    table_cap: 0
+  - id: results
+    fn: build_results
+    wave: 2
+    word_budget: [600, 1800]
+    table_cap: 0

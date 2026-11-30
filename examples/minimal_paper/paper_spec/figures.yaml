@@ -1,0 +1,14 @@
+schema_version: 1
+figures:
+  - id: FIG-DELTA-SIGMA
+    owner_section: results
+    layout: "1x1"
+    shared_axis_exception: false
+    dataset_header: "Mock Survey Y1"
+    x_axis:
+      concept_id: radial.projected_radius
+      label: "R [Mpc]"
+    y_axis:
+      concept_id: lensing.excess_surface_density
+      label: "\\Delta\\Sigma(R) [M_\\odot pc^{-2}]"
+    intended_takeaway: "Stacked lensing profile recovers input halo mass to 3% precision."
